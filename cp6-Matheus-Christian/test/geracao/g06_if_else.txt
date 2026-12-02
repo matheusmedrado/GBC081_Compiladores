@@ -1,0 +1,17 @@
+// if, else if e else encadeados.
+void classifica(int n) {
+    if (n < 0) {
+        putchar('N');
+    } else if (n == 0) {
+        putchar('Z');
+    } else {
+        putchar('P');
+    }
+}
+
+void main() {
+    classifica(-5);
+    classifica(0);
+    classifica(9);
+    puteol();
+}

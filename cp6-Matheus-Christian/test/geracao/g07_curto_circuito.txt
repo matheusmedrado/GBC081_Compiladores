@@ -1,0 +1,23 @@
+// && e || em curto-circuito: o lado direito não roda quando o esquerdo decide.
+bool chamou = false;
+
+bool marca() {
+    chamou = true;
+    return true;
+}
+
+void main() {
+    int x = 0;
+    putbool(x != 0 && 10 / x > 1);
+    puteol();
+    putbool(x == 0 || 10 / x > 1);
+    puteol();
+    putbool(false && marca());
+    putbool(chamou);
+    puteol();
+    putbool(true && marca());
+    putbool(chamou);
+    puteol();
+    putbool(!(x < 1) || x >= 0 && x <= 0);
+    puteol();
+}

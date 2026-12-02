@@ -1,0 +1,13 @@
+// Programa 2: erros sintáticos. O parser se recupera (modo pânico) e
+// acusa os dois na mesma passada; sem árvore, não há análise contextual.
+int dobro(int n) {
+    return n * 2;
+}
+
+void main() {
+    int x = 10
+    putint(dobro(x));
+    if (x > 5 {
+        puteol();
+    }
+}

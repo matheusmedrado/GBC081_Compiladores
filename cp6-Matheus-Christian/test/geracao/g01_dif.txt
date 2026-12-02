@@ -1,0 +1,9 @@
+// Aula 18: argumentos assimétricos; a vem em -2[LB] e b em -1[LB].
+int dif(int a, int b) {
+    return a - b;
+}
+
+void main() {
+    putint(dif(7, 2));
+    puteol();
+}

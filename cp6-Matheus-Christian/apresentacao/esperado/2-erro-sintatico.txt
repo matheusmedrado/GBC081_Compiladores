@@ -1,0 +1,3 @@
+erro sintático em 9:5: encontrado 'putint', esperado operador, ')', ';' ou ','
+erro sintático em 10:15: encontrado '{', esperado operador, ')', ';' ou ','
+programa rejeitado

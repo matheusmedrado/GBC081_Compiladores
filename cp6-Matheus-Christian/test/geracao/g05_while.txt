@@ -1,0 +1,11 @@
+// Aula 15: o laço com o teste no fim (JUMP h; g: corpo; h: teste; JUMPIF(1) g).
+void main() {
+    int n = 4;
+    int s = 0;
+    while (n > 0) {
+        s = s + n;
+        n = n - 1;
+    }
+    putint(s);
+    puteol();
+}

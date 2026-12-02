@@ -1,0 +1,3 @@
+erro léxico em 5:15: sequência de escape inválida '\q'
+erro léxico em 6:22: sequência de escape inválida '\p'
+programa rejeitado

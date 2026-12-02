@@ -1,0 +1,16 @@
+// Programa 3: erros semânticos, de declaração e de tipo. A identificação
+// e o verificador de tipos acusam todos numa passada; o gerador não roda.
+int dobro(int n) {
+    return n * 2;
+}
+
+void main() {
+    int x = 3;
+    int x = 4;
+    bool ok = x;
+    y = dobro(x);
+    putint(dobro(true));
+    if (x) {
+        puteol();
+    }
+}

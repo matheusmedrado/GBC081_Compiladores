@@ -1,0 +1,9 @@
+// getint: PUSH 1; LOADA -1[ST]; CALL getint. Como comando, o valor é descartado.
+void main() {
+    int a = getint();
+    putint(a + 1);
+    puteol();
+    getint();
+    putint(getint() * 2);
+    puteol();
+}

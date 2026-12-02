@@ -1,0 +1,23 @@
+// string: endereço do literal; atribuição, argumento e retorno copiam o endereço.
+string saudacao = "ola";
+
+string escolhe(bool b) {
+    if (b) {
+        return saudacao;
+    }
+    return "tchau";
+}
+
+void mostra(string s) {
+    putstr(s);
+    puteol();
+}
+
+void main() {
+    string t;
+    t = escolhe(false);
+    mostra(escolhe(true));
+    mostra(t);
+    mostra("ola");
+    mostra("");
+}

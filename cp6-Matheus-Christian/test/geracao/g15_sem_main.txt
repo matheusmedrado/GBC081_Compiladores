@@ -1,0 +1,2 @@
+// Sem void main(): a análise aceita, mas o gerador não tem ponto de entrada.
+int x = 1;

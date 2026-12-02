@@ -1,0 +1,15 @@
+JUMP 6[CB]         ; 0
+LOAD(1) -2[LB]     ; 1
+LOAD(1) -1[LB]     ; 2
+CALL sub[PB]       ; 3
+RETURN(1) 2        ; 4
+RETURN(1) 2        ; 5
+JUMP 13[CB]        ; 6
+LOADL 7            ; 7
+LOADL 2            ; 8
+CALL(SB) 1[CB]     ; 9
+CALL putint[PB]    ; 10
+CALL puteol[PB]    ; 11
+RETURN(0) 0        ; 12
+CALL(SB) 7[CB]     ; 13
+HALT               ; 14

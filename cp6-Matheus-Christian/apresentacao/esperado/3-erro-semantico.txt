@@ -1,0 +1,6 @@
+linha 9: 'x' já declarado neste escopo (linha 8)
+linha 10: inicialização de 'ok': esperado bool, veio int
+linha 11: 'y' não declarado
+linha 12: argumento 1 de 'dobro': esperado int, veio bool
+linha 13: condição de 'if' deve ser bool, mas é int
+programa rejeitado

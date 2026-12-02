@@ -1,0 +1,31 @@
+// Programa 4: declaração de variáveis, globais e locais, e o main.
+int total = 10;
+char letra = 'C';
+bool ligado = true;
+double taxa = 1.25;
+string curso = "GBC081";
+
+void main() {
+    int a = 3, b;
+    double media;
+    b = total * a;
+    media = (a + b) / 2.0;
+    putstr(curso);
+    puteol();
+    putint(b);
+    puteol();
+    putdouble(media);
+    puteol();
+    putdouble(taxa * a);
+    puteol();
+    putchar(letra);
+    puteol();
+    putbool(ligado && b > total);
+    puteol();
+    {
+        int dobro = b * 2;
+        total = dobro + 1;
+    }
+    putint(total);
+    puteol();
+}

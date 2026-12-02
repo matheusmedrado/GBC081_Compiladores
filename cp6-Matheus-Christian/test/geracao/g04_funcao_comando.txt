@@ -1,0 +1,14 @@
+// Função como comando: o resultado sai com POP(0) 1 e a pilha final só tem a global.
+int contador = 0;
+
+int dobro(int x) {
+    contador = contador + 1;
+    return x * 2;
+}
+
+void main() {
+    dobro(4);
+    dobro(5);
+    putint(contador);
+    puteol();
+}

@@ -1,0 +1,14 @@
+// Aula 18: recursão; a chamada de dentro já acha a entrada (CALL(SB) 1[CB]).
+int fat(int n) {
+    if (n <= 1) {
+        return 1;
+    }
+    return n * fat(n - 1);
+}
+
+void main() {
+    putint(fat(3));
+    puteol();
+    putint(fat(7));
+    puteol();
+}

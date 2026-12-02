@@ -1,0 +1,22 @@
+// Blocos: POP(0) s no fim de cada um e nomes que escondem os de fora.
+int x = 1;
+
+void main() {
+    int y = 2;
+    {
+        int x = 10;
+        int z = x + y;
+        putint(z);
+        puteol();
+        {
+            int y = 100;
+            putint(x + y);
+            puteol();
+        }
+        putint(y);
+        puteol();
+    }
+    putint(x);
+    puteol();
+    x = x + y;
+}

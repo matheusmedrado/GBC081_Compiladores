@@ -1,0 +1,17 @@
+// Globais na ordem do texto: o inicializador pode chamar função já declarada.
+int base = 5;
+
+int triplo(int v) {
+    return v * 3;
+}
+
+int t = triplo(base) + 1;
+bool ok = t == 16;
+
+void main() {
+    putint(t);
+    puteol();
+    putbool(ok);
+    puteol();
+    base = 0;
+}

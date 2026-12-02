@@ -1,0 +1,21 @@
+// return de dentro de um laço e de um bloco: o RETURN desfaz o registro inteiro.
+int primeiroDivisor(int n) {
+    int d = 2;
+    while (d < n) {
+        {
+            int r = n % d;
+            if (r == 0) {
+                return d;
+            }
+        }
+        d = d + 1;
+    }
+    return n;
+}
+
+void main() {
+    putint(primeiroDivisor(91));
+    puteol();
+    putint(primeiroDivisor(13));
+    puteol();
+}

@@ -1,0 +1,9 @@
+// Programa 1: erros léxicos. O scanner acusa os dois e segue até o fim
+// do arquivo; com erro léxico, o programa é rejeitado antes da análise
+// contextual e não chega ao gerador.
+void main() {
+    char c = '\q';
+    string s = "linha\p";
+    putchar(c);
+    putstr(s);
+}

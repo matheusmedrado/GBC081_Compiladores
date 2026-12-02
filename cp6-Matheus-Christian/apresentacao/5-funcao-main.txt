@@ -1,0 +1,13 @@
+// Programa 5: uma função simples e o main, que a chama.
+int quadrado(int n) {
+    return n * n;
+}
+
+void main() {
+    int x = 7;
+    int y = quadrado(x);
+    putint(y);
+    puteol();
+    putint(quadrado(x + 1) - quadrado(2));
+    puteol();
+}

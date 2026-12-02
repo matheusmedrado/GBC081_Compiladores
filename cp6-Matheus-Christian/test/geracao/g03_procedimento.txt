@@ -1,0 +1,15 @@
+// Procedimento com efeito: RETURN(0) 1 no fim e no return do meio.
+void mostra(int v) {
+    if (v < 0) {
+        putchar('-');
+        puteol();
+        return;
+    }
+    putint(v);
+    puteol();
+}
+
+void main() {
+    mostra(42);
+    mostra(-1);
+}

@@ -1,0 +1,19 @@
+igual   g01_dif
+igual   g02_fat
+igual   g03_procedimento
+igual   g04_funcao_comando
+igual   g05_while
+igual   g06_if_else
+igual   g07_curto_circuito
+igual   g08_blocos
+igual   g09_double
+igual   g10_string
+igual   g11_char_int
+igual   g12_entrada
+igual   g13_globais
+igual   g14_return_laco
+--      g15_sem_main (sem listagem: o programa não tem void main)
+igual   4-variaveis-main
+igual   5-funcao-main
+
+16 programas, 16 com a mesma saída nos dois interpretadores

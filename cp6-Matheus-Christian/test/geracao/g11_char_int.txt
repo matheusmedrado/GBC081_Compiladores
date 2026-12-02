@@ -1,0 +1,24 @@
+// char é o código numa palavra; divisão e resto truncam como no Java.
+void main() {
+    char c = 'a';
+    int n = c + 1;
+    putint(n);
+    puteol();
+    putchar(c);
+    putchar('\t');
+    putchar('z');
+    puteol();
+    putint('\n');
+    puteol();
+    putbool(c < 'b');
+    putbool(!true);
+    puteol();
+    putint(-c);
+    puteol();
+    putint(7 / 2);
+    putchar(' ');
+    putint(-7 / 2);
+    putchar(' ');
+    putint(-7 % 2);
+    puteol();
+}
