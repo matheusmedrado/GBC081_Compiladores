@@ -4,6 +4,7 @@ O compilador completo: scanner (CP1), parser (CP2), AST (CP3), identificação (
 
 ```
 cp6-Matheus-Christian/
+  log-uso-ia.md          o registro do uso de ferramentas de IA no checkpoint
   gerador-design.md      os esquemas de código e as decisões do gerador (double, string, E/S, main)
   tipos-design.md escopo-design.md ast-design.md gramatica-first-follow.md   os documentos do CP2 ao CP5
   testa-triangle.sh      roda os programas no interpretador da TAM do livro e compara com o nosso
@@ -41,7 +42,7 @@ java -cp out tam.Main [--trace] [--pilha] programa.tam
 
 ### No interpretador da TAM do professor
 
-O `.obj` é o formato de `TAM.Instruction` das Triangle Tools 2.1 (Watt e Brown), o interpretador que o professor indicou: quatro `int` por instrução (`op`, `r`, `n`, `d`). Com o `Triangle-2.1.jar` baixado de https://www.dcs.gla.ac.uk/~daw/books/PLPJ/software.html (a licença não deixa pôr o jar no repositório):
+O `.obj` é o formato de `TAM.Instruction` das Triangle Tools 2.1 (Watt e Brown), o interpretador que o professor indicou: quatro `int` por instrução (`op`, `r`, `n`, `d`). Com o `Triangle-2.1.jar` baixado de https://www.dcs.gla.ac.uk/~daw/books/PLPJ/Triangle-2.1.jar (a página de software é https://www.dcs.gla.ac.uk/~daw/books/PLPJ/software.html; a licença não deixa pôr o jar no repositório):
 
 ```
 java -cp Triangle-2.1.jar TAM.Interpreter apresentacao/5-funcao-main.obj
